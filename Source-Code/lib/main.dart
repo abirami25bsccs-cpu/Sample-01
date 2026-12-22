@@ -1,7 +1,10 @@
 import 'package:flutter/material.dart';
 
 import 'app.dart';
+import 'services/aquapet_repository.dart';
 
-void main() {
-  runApp(const AquapetApp());
+Future<void> main() async {
+  WidgetsFlutterBinding.ensureInitialized();
+  final repository = await AquapetRepository.create();
+  runApp(AquapetApp(repository: repository));
 }

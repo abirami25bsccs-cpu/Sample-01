@@ -1,5 +1,13 @@
 enum Temperament { peaceful, semiAggressive, aggressive }
 
+extension TemperamentLabel on Temperament {
+  String get label => switch (this) {
+        Temperament.peaceful => 'Peaceful',
+        Temperament.semiAggressive => 'Semi-aggressive',
+        Temperament.aggressive => 'Aggressive',
+      };
+}
+
 class FishSpecies {
   const FishSpecies({
     required this.id,

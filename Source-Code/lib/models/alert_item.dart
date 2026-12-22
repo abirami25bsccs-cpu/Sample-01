@@ -1,4 +1,4 @@
-enum AlertSeverity { warning, danger }
+enum AlertSeverity { safe, warning, danger }
 
 class AlertItem {
   const AlertItem({
