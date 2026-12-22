@@ -1,0 +1,3 @@
+class AquapetRepository {
+  const AquapetRepository();
+}

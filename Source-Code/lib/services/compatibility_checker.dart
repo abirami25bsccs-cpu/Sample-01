@@ -1,0 +1,3 @@
+class CompatibilityChecker {
+  const CompatibilityChecker();
+}
