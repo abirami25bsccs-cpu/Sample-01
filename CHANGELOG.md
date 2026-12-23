@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [bf970cb] - 2026-12-23 20:23:45 IST
+
+- **Progression**: `3a42831` --> `ee4a469` --> `bf970cb`
+- **Old Commit Hash**: `3a42831` (changelog commit: `ee4a469`)
+- **New Commit Hash**: `bf970cb`
+- **Timestamp (IST)**: `2026-12-23 20:23:45 IST`
+- **Commit Message**: `feat(aquapet): set custom Android launcher icon`
+
+### Progression Summary
+Replaced the default Flutter launcher icons with the user-supplied Aquapet logo (assets/logo img.jpg), rescaled to the standard Android mipmap densities (48/72/96/144/192 px).
+Updated all five mipmap-*/ic_launcher.png resources; AndroidManifest.xml already references @mipmap/ic_launcher so no manifest change was required.
+Verified flutter analyze (0 errors, 11 info-level SDK notices) and flutter test (9/9 passed); the web preview remains available at http://localhost:8080.
+Android APK build is still blocked locally by the missing NDK 28.2.13676358, so the icon change is committed ahead of the build.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this launcher-icon update, so it does not record the icon generation or verification runs for commit bf970cb.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [3a42831] - 2026-12-23 19:42:56 IST
 
 - **Progression**: `59f7b76` --> `bcc1adb` --> `3a42831`
