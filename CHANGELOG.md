@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [91edc13] - 2026-12-23 17:32:17 IST
+
+- **Progression**: `a527a86` --> `0af87b5` --> `91edc13`
+- **Old Commit Hash**: `a527a86` (changelog commit: `0af87b5`)
+- **New Commit Hash**: `91edc13`
+- **Timestamp (IST)**: `2026-12-23 17:32:17 IST`
+- **Commit Message**: `docs(screenshots): add M3 water parameters checkpoint`
+
+### Progression Summary
+Captured the M3 water-parameters checkpoint screenshot at assets/screenshots/03-water-parameters.png from the running Aquapet Chrome session.
+Verified M3 scope is present: Parameters screen logs pH/ammonia/nitrite/nitrate/temperature with history and danger/caution evaluation.
+Confirmed flutter analyze reported 0 errors (14 info-level notices) and flutter test passed (9/9 tests).
+No application code changes were needed for this checkpoint; this commit records the M3 screenshot artifact only.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this M3 checkpoint verification and screenshot capture, so it does not record the Flutter analyze/test/run actions for commit 91edc13.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [a527a86] - 2026-12-23 17:24:02 IST
 
 - **Progression**: `28e08a9` --> `7233888` --> `a527a86`
