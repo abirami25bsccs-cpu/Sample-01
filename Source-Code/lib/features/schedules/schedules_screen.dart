@@ -252,7 +252,7 @@ class _AddScheduleSheetState extends State<_AddScheduleSheet> {
             ),
             const SizedBox(height: 10),
             DropdownButtonFormField<ScheduleType>(
-              value: _type,
+              initialValue: _type,
               decoration: const InputDecoration(labelText: 'Task type'),
               items: const [
                 DropdownMenuItem(value: ScheduleType.waterChange, child: Text('Partial water change')),

@@ -297,7 +297,7 @@ class _SectionHeader extends StatelessWidget {
             Text(subtitle, style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
           ]),
         ),
-        if (action != null) action!,
+        ?action,
       ],
     );
   }

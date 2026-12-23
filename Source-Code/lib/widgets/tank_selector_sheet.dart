@@ -120,7 +120,7 @@ class _TankSelectorSheetState extends State<TankSelectorSheet> {
                         const SizedBox(width: 10),
                         Expanded(
                           child: DropdownButtonFormField<WaterType>(
-                            value: _waterType,
+                            initialValue: _waterType,
                             decoration: const InputDecoration(labelText: 'Water type'),
                             items: const [
                               DropdownMenuItem(value: WaterType.freshwater, child: Text('Freshwater')),
