@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [d8d3060] - 2026-12-23 17:39:49 IST
+
+- **Progression**: `bb941cf` --> `103b6e4` --> `d8d3060`
+- **Old Commit Hash**: `bb941cf` (changelog commit: `103b6e4`)
+- **New Commit Hash**: `d8d3060`
+- **Timestamp (IST)**: `2026-12-23 17:39:49 IST`
+- **Commit Message**: `docs(screenshots): add M5 compatibility checker checkpoint`
+
+### Progression Summary
+Captured the M5 compatibility-checker checkpoint screenshot at assets/screenshots/05-compatibility-checker.png from the running Aquapet Chrome session.
+Verified M5 scope is present: Compatibility screen provides multi-species selection with Safe/Caution/Incompatible verdicts and pH/temp overlap plus aggression warnings.
+Confirmed flutter analyze reported 0 errors (14 info-level notices) and flutter test passed (9/9 tests).
+No application code changes were needed for this checkpoint; this commit records the M5 screenshot artifact only.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this M5 checkpoint verification and screenshot capture, so it does not record the Flutter analyze/test/run actions for commit d8d3060.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [bb941cf] - 2026-12-23 17:35:45 IST
 
 - **Progression**: `91edc13` --> `40b9f95` --> `bb941cf`
