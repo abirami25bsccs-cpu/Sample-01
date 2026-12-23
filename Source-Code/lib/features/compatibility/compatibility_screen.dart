@@ -101,7 +101,7 @@ class _CompatibilityScreenState extends State<CompatibilityScreen> {
                 label: 'Temp overlap',
                 value: report.tempOverlapC == null
                     ? 'None'
-                    : '${report.tempOverlapC!.min.toStringAsFixed(0)}-${report.tempOverlapC!.max.toStringAsFixed(0)}°C',
+                    : '\-\°C',
               ),
             ]),
           ]),
