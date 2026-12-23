@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [3a42831] - 2026-12-23 19:42:56 IST
+
+- **Progression**: `59f7b76` --> `bcc1adb` --> `3a42831`
+- **Old Commit Hash**: `59f7b76` (changelog commit: `bcc1adb`)
+- **New Commit Hash**: `3a42831`
+- **Timestamp (IST)**: `2026-12-23 19:42:56 IST`
+- **Commit Message**: `feat(aquapet): add custom logo to app bar`
+
+### Progression Summary
+Added the user-supplied logo (assets/logo img.jpg copied to Source-Code/assets/images/logo.jpg) and declared it in pubspec.yaml.
+Displayed the logo as a rounded 36x36 thumbnail beside the Aquapet title and tank name in the app bar without changing the rest of the design.
+Verified flutter pub get, flutter analyze (0 errors, 11 info-level SDK notices), and flutter test (9/9 passed); preview refreshed at http://localhost:8080.
+Captured the app-bar logo screenshot at assets/screenshots/09-logo-appbar.png.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this logo integration session, so it does not record the asset addition, app-bar edit, or verification runs for commit 3a42831.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [59f7b76] - 2026-12-23 18:20:04 IST
 
 - **Progression**: `8539f93` --> `32c188d` --> `59f7b76`
