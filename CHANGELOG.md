@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [a527a86] - 2026-12-23 17:24:02 IST
+
+- **Progression**: `28e08a9` --> `7233888` --> `a527a86`
+- **Old Commit Hash**: `28e08a9` (changelog commit: `7233888`)
+- **New Commit Hash**: `a527a86`
+- **Timestamp (IST)**: `2026-12-23 17:24:02 IST`
+- **Commit Message**: `docs(screenshots): add M2 tank overview checkpoint`
+
+### Progression Summary
+Captured the M2 tank-overview checkpoint screenshot at assets/screenshots/02-tank-overview.png from the running Aquapet Chrome build.
+Verified M2 scope is present: offline SharedPreferences repository with seeded tank/readings/schedules and the tank selector switch/add flow.
+Confirmed flutter analyze reported 0 errors (14 info-level notices) and flutter test passed (9/9 tests).
+No application code changes were needed for this checkpoint; this commit records the M2 screenshot artifact only.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this M2 checkpoint verification and screenshot capture, so it does not record the Flutter analyze/test/run actions for commit a527a86.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [28e08a9] - 2026-12-23 14:54:36 IST
 
 - **Progression**: `ee9ffca` --> `6dff79d` --> `28e08a9`
