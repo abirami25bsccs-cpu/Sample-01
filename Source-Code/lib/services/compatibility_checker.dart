@@ -91,7 +91,7 @@ class CompatibilityChecker {
       issues.add(CompatibilityIssue(
         verdict: CompatibilityVerdict.caution,
         message:
-            'Shared temperature range is tight (${tempOverlap.min.toStringAsFixed(0)}-${tempOverlap.max.toStringAsFixed(0)}°C).',
+            'Shared temperature range is tight (${tempOverlap.min.toStringAsFixed(0)}-${tempOverlap.max.toStringAsFixed(0)}Â°C).',
       ));
     }
 

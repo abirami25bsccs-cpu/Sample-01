@@ -88,7 +88,7 @@ class _TankSelectorSheetState extends State<TankSelectorSheet> {
                     child: Icon(tank.waterType == WaterType.freshwater ? Icons.water_drop : Icons.waves),
                   ),
                   title: Text(tank.name, style: const TextStyle(fontWeight: FontWeight.w700)),
-                  subtitle: Text('${tank.volumeLiters.toStringAsFixed(0)} L • pH ${tank.minPh}-${tank.maxPh} • ${tank.minTempC}-${tank.maxTempC}°C'),
+                  subtitle: Text('${tank.volumeLiters.toStringAsFixed(0)} L â€¢ pH ${tank.minPh}-${tank.maxPh} â€¢ ${tank.minTempC}-${tank.maxTempC}Â°C'),
                   trailing: selected ? const Icon(Icons.check_circle, color: Color(0xFF2E7D5B)) : const Icon(Icons.chevron_right),
                 ),
               );
@@ -142,9 +142,9 @@ class _TankSelectorSheetState extends State<TankSelectorSheet> {
                     const SizedBox(height: 10),
                     Row(
                       children: [
-                        Expanded(child: TextFormField(controller: _minTemp, decoration: const InputDecoration(labelText: 'Min temp °C'), keyboardType: TextInputType.number, validator: _number)),
+                        Expanded(child: TextFormField(controller: _minTemp, decoration: const InputDecoration(labelText: 'Min temp Â°C'), keyboardType: TextInputType.number, validator: _number)),
                         const SizedBox(width: 10),
-                        Expanded(child: TextFormField(controller: _maxTemp, decoration: const InputDecoration(labelText: 'Max temp °C'), keyboardType: TextInputType.number, validator: _number)),
+                        Expanded(child: TextFormField(controller: _maxTemp, decoration: const InputDecoration(labelText: 'Max temp Â°C'), keyboardType: TextInputType.number, validator: _number)),
                       ],
                     ),
                     const SizedBox(height: 14),

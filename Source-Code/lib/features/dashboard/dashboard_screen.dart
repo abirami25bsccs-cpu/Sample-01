@@ -123,7 +123,7 @@ class DashboardScreen extends StatelessWidget {
               ReadingCard(
                 label: 'Temperature',
                 value: latest.temperatureC.toStringAsFixed(1),
-                unit: '°C',
+                unit: 'Â°C',
                 status: _statusFor('Temperature', alerts),
                 icon: Icons.thermostat_outlined,
               ),
@@ -355,7 +355,7 @@ class _TaskTile extends StatelessWidget {
           ),
         ),
         title: Text(schedule.title, style: const TextStyle(fontWeight: FontWeight.w700)),
-        subtitle: Text('Every ${_interval(schedule.intervalHours)} • ${_dueText(schedule.nextDueAt)}'),
+        subtitle: Text('Every ${_interval(schedule.intervalHours)} â€¢ ${_dueText(schedule.nextDueAt)}'),
         trailing: Container(
           padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 6),
           decoration: BoxDecoration(color: color.withValues(alpha: 0.12), borderRadius: BorderRadius.circular(999)),

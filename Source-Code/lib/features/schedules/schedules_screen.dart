@@ -147,7 +147,7 @@ class _ScheduleCard extends StatelessWidget {
               child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
                 Text(schedule.title, style: const TextStyle(fontWeight: FontWeight.w700)),
                 const SizedBox(height: 2),
-                Text('${schedule.type.label} • every ${_interval(schedule.intervalHours)}',
+                Text('${schedule.type.label} â€¢ every ${_interval(schedule.intervalHours)}',
                     style: Theme.of(context).textTheme.bodySmall?.copyWith(color: Theme.of(context).colorScheme.onSurfaceVariant)),
               ]),
             ),
@@ -189,10 +189,10 @@ class _ScheduleCard extends StatelessWidget {
     if (diff.isNegative) {
       final late = now.difference(due);
       final ago = late.inHours < 1 ? '${late.inMinutes} min' : late.inDays < 1 ? '${late.inHours} h' : '${late.inDays} d';
-      return 'Due $stamp • overdue by $ago';
+      return 'Due $stamp â€¢ overdue by $ago';
     }
     final inText = diff.inHours < 1 ? '${diff.inMinutes} min' : diff.inDays < 1 ? '${diff.inHours} h' : '${diff.inDays} d';
-    return 'Due $stamp • in $inText';
+    return 'Due $stamp â€¢ in $inText';
   }
 }
 

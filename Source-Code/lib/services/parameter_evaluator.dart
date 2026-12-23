@@ -58,8 +58,8 @@ class ParameterEvaluator {
       tempSeverity,
       'Temperature',
       tempSeverity == AlertSeverity.danger
-          ? 'Temperature ${reading.temperatureC.toStringAsFixed(1)}°C is outside ${tank.minTempC}-${tank.maxTempC}°C.'
-          : 'Temperature ${reading.temperatureC.toStringAsFixed(1)}°C is close to the limit.',
+          ? 'Temperature ${reading.temperatureC.toStringAsFixed(1)}Â°C is outside ${tank.minTempC}-${tank.maxTempC}Â°C.'
+          : 'Temperature ${reading.temperatureC.toStringAsFixed(1)}Â°C is close to the limit.',
       reading.temperatureC,
     );
 

@@ -169,7 +169,7 @@ class _ReadingHistoryTile extends StatelessWidget {
           const SizedBox(height: 10),
           Wrap(spacing: 8, runSpacing: 8, children: [
             _MetricChip(label: 'pH', value: reading.ph.toStringAsFixed(1)),
-            _MetricChip(label: 'Temp', value: '${reading.temperatureC.toStringAsFixed(1)}°C'),
+            _MetricChip(label: 'Temp', value: '${reading.temperatureC.toStringAsFixed(1)}Â°C'),
             _MetricChip(label: 'Ammonia', value: '${reading.ammoniaPpm.toStringAsFixed(2)} ppm'),
             _MetricChip(label: 'Nitrite', value: '${reading.nitritePpm.toStringAsFixed(2)} ppm'),
             _MetricChip(label: 'Nitrate', value: '${reading.nitratePpm.toStringAsFixed(0)} ppm'),
@@ -188,7 +188,7 @@ class _ReadingHistoryTile extends StatelessWidget {
     final hour = t.hour % 12 == 0 ? 12 : t.hour % 12;
     final ampm = t.hour >= 12 ? 'PM' : 'AM';
     final min = t.minute.toString().padLeft(2, '0');
-    return '${months[t.month - 1]} ${t.day}, ${t.year} • $hour:$min $ampm';
+    return '${months[t.month - 1]} ${t.day}, ${t.year} â€¢ $hour:$min $ampm';
   }
 }
 
@@ -263,7 +263,7 @@ class _LogReadingSheetState extends State<_LogReadingSheet> {
             Row(children: [
               Expanded(child: TextFormField(controller: _ph, decoration: const InputDecoration(labelText: 'pH'), keyboardType: const TextInputType.numberWithOptions(decimal: true), validator: _num)),
               const SizedBox(width: 10),
-              Expanded(child: TextFormField(controller: _temp, decoration: const InputDecoration(labelText: 'Temp (°C)'), keyboardType: const TextInputType.numberWithOptions(decimal: true), validator: _num)),
+              Expanded(child: TextFormField(controller: _temp, decoration: const InputDecoration(labelText: 'Temp (Â°C)'), keyboardType: const TextInputType.numberWithOptions(decimal: true), validator: _num)),
             ]),
             const SizedBox(height: 10),
             Row(children: [
