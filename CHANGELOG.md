@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [28e08a9] - 2026-12-23 14:54:36 IST
+
+- **Progression**: `ee9ffca` --> `6dff79d` --> `28e08a9`
+- **Old Commit Hash**: `ee9ffca` (changelog commit: `6dff79d`)
+- **New Commit Hash**: `28e08a9`
+- **Timestamp (IST)**: `2026-12-23 14:54:36 IST`
+- **Commit Message**: `fix(aquapet): re-encode sources as UTF-8 to clear analyzer errors`
+
+### Progression Summary
+Fixed the Flutter analyzer's stale "Target of URI doesn't exist" errors across seven Dart files that contained raw Windows-1252 degree and bullet bytes.
+Re-encoded those files as valid UTF-8 so `°` and `•` are preserved, and normalized working-tree line endings so no other files changed.
+Verified with flutter analyze (0 errors, 14 info-level notices) and flutter test (9/9 passed).
+Captured the updated dashboard screenshot at assets/screenshots/02-analyze-clean.png.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell activity (Get-Location/Test-Path/Get-ChildItem) and /commit interactions around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this UTF-8 encoding fix performed in the OpenCode session, so it does not record the analyzer debugging or file re-encoding done for commit 28e08a9.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [ee9ffca] - 2026-12-23 01:16:10 IST
 
 - **Progression**: `04f66ea` --> `ff183dd` --> `ee9ffca`
