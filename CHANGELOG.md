@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [59f7b76] - 2026-12-23 18:20:04 IST
+
+- **Progression**: `8539f93` --> `32c188d` --> `59f7b76`
+- **Old Commit Hash**: `8539f93` (changelog commit: `32c188d`)
+- **New Commit Hash**: `59f7b76`
+- **Timestamp (IST)**: `2026-12-23 18:20:04 IST`
+- **Commit Message**: `fix(aquapet): clean garbled tank and temperature labels`
+
+### Progression Summary
+Fixed garbled/mis-encoded tank and temperature labels in the tank selector and compatibility screen by restoring proper `°C` and bullet separators.
+Kept the existing design and behavior intact while making tank details and temperature-overlap labels readable.
+Verified flutter analyze (0 errors, 11 info-level SDK deprecation notices) and flutter test (9/9 passed); app preview running at http://localhost:8080.
+Captured screenshot assets/screenshots/08-ui-polish.png for this UI polish checkpoint.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this UI-label cleanup and verification session, so it does not record the code edits, analyze/test runs, or screenshot capture for commit 59f7b76.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [8539f93] - 2026-12-23 17:55:10 IST
 
 - **Progression**: `1a7b9d2` --> `d5a1447` --> `8539f93`
