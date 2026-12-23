@@ -4,6 +4,28 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [8539f93] - 2026-12-23 17:55:10 IST
+
+- **Progression**: `1a7b9d2` --> `d5a1447` --> `8539f93`
+- **Old Commit Hash**: `1a7b9d2` (changelog commit: `d5a1447`)
+- **New Commit Hash**: `8539f93`
+- **Timestamp (IST)**: `2026-12-23 17:55:10 IST`
+- **Commit Message**: `fix(aquapet): resolve actionable analyzer infos`
+
+### Progression Summary
+Resolved actionable Flutter analyzer infos by using a null-aware element in the dashboard section header and replacing deprecated DropdownButtonFormField `value` with `initialValue`.
+Touched schedules and tank selector forms plus dashboard UI code only; no functional behavior changes were intended.
+Verified flutter analyze reports 0 errors (11 remaining info-level SDK material.dart deprecation notices) and flutter test passes (9/9).
+Captured screenshot assets/screenshots/07-analyzer-cleanup.png for this cleanup checkpoint.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST).
+The log shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST in the Sample-01 workspace.
+It predates this analyzer-cleanup session, so it does not record the code edits, flutter analyze/test runs, or screenshot capture for commit 8539f93.
+No missing-log condition; the newest available .log was reviewed for this report.
+
+---
+
 ## [1a7b9d2] - 2026-12-23 17:43:41 IST
 
 - **Progression**: `d8d3060` --> `558bb04` --> `1a7b9d2`
