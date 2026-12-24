@@ -4,6 +4,24 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [57dd1f8] - 2026-12-24 20:04:59 IST
+
+- **Progression**: `719c0ef` --> `57dd1f8`
+- **Old Commit Hash**: `719c0ef`
+- **New Commit Hash**: `57dd1f8`
+- **Timestamp (IST)**: `2026-12-24 20:04:59 IST`
+- **Commit Message**: `add android aquapet apk`
+
+### Progression Summary
+Removed the duplicate debug APK apk/aquapet-1.0.0-debug.apk (82,489,513 bytes), leaving apk/Aquapet.apk as the single Android Aquapet build artifact.
+This keeps the Android APK available in the repository without shipping two identical ~82 MB binaries.
+
+### Keylogger Report
+Latest log inspected: setup/keylogger/Windows/logs/2026-12-22__22-10-17.log (2,386 bytes, last write 2026-12-22 22:41:42 IST); it shows VS Code/PowerShell and /commit activity around 22:21-22:41 IST.
+It predates this APK cleanup, so it does not record the staged deletion in commit 57dd1f8; no missing-log condition, newest available .log reviewed.
+
+---
+
 ## [bf970cb] - 2026-12-23 20:23:45 IST
 
 - **Progression**: `3a42831` --> `ee4a469` --> `bf970cb`
